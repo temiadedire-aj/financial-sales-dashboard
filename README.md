@@ -44,7 +44,7 @@ Analyze sales performance to identify:
 
 ## Dashboard Preview
 
-![Dashboard](retail_sales_dashboard.png)
+![Dashboard](retail_sales_dashboard.png.png)
 
 ---
 
